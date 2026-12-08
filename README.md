@@ -45,8 +45,7 @@ Settings are stored per project in `<project>.bscan.json` next to the KiCad
 project. Without a KiCad project (no board open, or no KiCad at all) they go
 to a file of their own: by default `no-project.bscan.json` in the user's
 configuration folder (`~/.config/kicad-bscan/` on Linux, `%APPDATA%\kicad-bscan\`
-on Windows, ToDo not a folder `~/Library/Preferences/kicad-bscan Preferences` and
-`~/Library/Preferences/kicad-bscan.plist` on macOS);
+on Windows, `~/Library/Preferences/kicad-bscan` on macOS);
 **Settings file...** opens another one or saves them as a new one, e.g. one per board.
 
 ## Requirements
