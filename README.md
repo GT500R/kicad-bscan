@@ -149,8 +149,6 @@ window icon to `~/.local/share` – some desktops (GNOME on Wayland in
 particular) take the taskbar icon only from there. Not wanted:
 `-DBSCAN_INSTALL_DESKTOP_FILE=OFF`.
 
-On macOS ... - ToDo: Is there something special worth mentioning?
-
 **4. In KiCad:**
 
 1. *Preferences → Plugins*: enable **"Enable KiCad API"** (off by default).
