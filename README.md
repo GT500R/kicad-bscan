@@ -67,6 +67,11 @@ The plugin is built from source.
 sudo dnf install cmake gcc-c++ protobuf-devel protobuf-compiler nng-devel wxGTK-devel json-devel
 ```
 
+Install the runtime dependency OpenOCD
+```sh
+sudo dnf install openocd
+```
+
 Needed: a C++23 compiler (GCC ≥ 13), wxWidgets ≥ 3.2, Protobuf, NNG,
 nlohmann/json ≥ 3.2.
 
@@ -80,8 +85,10 @@ pacman -S git mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-cmake \
           mingw-w64-ucrt-x86_64-nlohmann-json
 ```
 
-The steps below are the same in that shell. MSYS2 also has OpenOCD
-(`mingw-w64-ucrt-x86_64-openocd`, without the optional extensions).
+Install the runtime dependency OpenOCD
+```sh
+pacman -S mingw-w64-ucrt-x86_64-openocd
+```
 
 **macOS:** built with Xcode command line tools:
 
@@ -104,7 +111,7 @@ brew extract --version=1.12.0 nng $USER/local
 brew install nng@1.12.0
 ```
 
-Optionally install OpenOCD
+Install the runtime dependency OpenOCD
 ```zsh
 brew install openocd
 ```
